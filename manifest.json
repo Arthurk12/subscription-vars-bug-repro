@@ -1,0 +1,6 @@
+{
+  "requiredSdkVersion": "~0.1.14",
+  "name": "SubscriptionVarsBugRepro",
+  "version": "0.0.1",
+  "javascriptEntrypointUrl": "SubscriptionVarsBugRepro.js"
+}
